@@ -25,4 +25,4 @@ It was stated before that resources often have attributes associated with them, 
 
 Imagine that you have a particular book, and you're going through the process of deleting that book. It is useful to know when the delete request is in flight, and then if it fails or if it succeeds. This information is used to show loading indicators and messages to the user of your web application.
 
-redux-simple-resource tracks this metadata for you as you make requests. This is the main motivation behind redux-simple-resource: tracking this metadata for all resources across different requests requires a lot of boilerplate. With redux-simple-resource, you get all of this metadata tracking out of the box.
+redux-simple-resource tracks this metadata for you as you make requests. This is the primary benefit that you get out of using redux-simple-resource: tracking this metadata for all resources across all requests requires a lot of boilerplate. With redux-simple-resource, you get all of this metadata tracking out of the box.
