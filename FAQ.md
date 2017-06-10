@@ -18,10 +18,10 @@ Yes, it does. You may want to write a plugin to handle some advanced features pr
 
 Yup. In fact, this is the use case that this library was built for. The only requirement is that the data returned can be reasonably mapped to the concept of a resource.
 
-#### What does the adjective "simple" refer to?
+#### What does the adjective "simple" in the library's name refer to?
 
-The use of the word "simple" in the name of this library is supposed to reference the fact that this library doesn't define a notion of resources having relationships, so they're standalone, or simple resources.
+This is supposed to reference the fact that this library doesn't have notion of resources having relationships. Every resource in this library is "standalone," or "simple."
 
 The word isn't intended to reference how easy or difficult it is to learn or use this library, although we do hope that it makes working with resources easier for you.
 
-If other names were available, we would have used another name for this library.
+We would have used a different name for this library, but the time that we created it, most other names using "redux" and "resource" were already taken.
