@@ -1,0 +1,1 @@
+Use this project to drastically reduce Redux boilerplate when CRUD'ing remote resources.
