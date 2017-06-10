@@ -10,7 +10,7 @@ For many web applications, resources are stored in an external system, and inter
 
 Requests are asynchronous actions to change a resource. Often times, they are HTTP requests.
 
-There are four operations you can perform against a resource using a requests: you can create them, retrieve them, update them, or delete them. These four operations are collectively known as [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete).
+There are four operations you can perform against a resource using requests: you can create them, retrieve them, update them, or delete them. These four operations are collectively known as [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete).
 
 Because Requests often occur over a network, there is a notion of a "Request Status." This is the state that the request is in. All requests are in one of four states:
 
