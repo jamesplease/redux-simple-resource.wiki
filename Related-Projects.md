@@ -14,4 +14,4 @@ It provides less detail about individual resource's metadata than `redux-simple-
 
 #### [redux-resource](https://github.com/jfairbank/redux-resource)
 
-This library builds action creators for you. It doesn't provide reducers, so it has no notion of metadata tracking.
+This library builds action creators for you. It does not provide reducers, so it does not track metadata.
