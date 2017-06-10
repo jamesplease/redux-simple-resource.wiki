@@ -8,7 +8,7 @@ They're coming soon. We thought that the primary value add of redux-simple-resou
 
 #### Does this only work with React?
 
-Nope. The only requirement is that you are using Redux, or a library that has a similar API to Redux.
+No. The only requirement is that you are using Redux, or a library that has a similar API to Redux.
 
 #### Does this work with a backend that adheres to a strict format, such as JSON API?
 
