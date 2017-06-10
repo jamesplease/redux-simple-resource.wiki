@@ -2,7 +2,7 @@ There are three core concepts that are helpful to understand before working with
 
 ### Resources
 
-A resource is an abstract object that you interact with in your application. For instance, if your web application manages a library, then you might have two resources: "books" and "members." Resources typically have attributes, such as a "name" or "releaseYear."
+A resource is an abstract object that you interact with in your application. For instance, if your web application manages a public library, then you might have two resources: "books" and "members." Resources typically have attributes, such as a "name" or "releaseYear."
 
 For many web applications, resources are stored in an external system, and interactions with the resources occur over a network. These interactions are called "Requests."
 
